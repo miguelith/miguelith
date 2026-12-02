@@ -11,6 +11,7 @@ Currently learning through **Boot.dev** and **TryHackMe**.
 - [BookBot](https://github.com/miguelith/bookbot) - A book character and word counter built with Python.
 - [Asteroids](https://github.com/miguelith/asteroids) - An arcade game built with Python and Pygame.
 - [AI Agent](https://github.com/miguelith/ai-agent) - A command-line AI agent built with Python, OpenRouter and the OpenAI SDK as part of Boot.dev.
+- [Static Site Generator](https://github.com/miguelith/static-site-generator) - A Markdown-to-HTML static site generator built with Python as part of Boot.dev.
 
 ### Elsewhere
 
