@@ -12,6 +12,7 @@ Currently learning through **Boot.dev** and **TryHackMe**.
 - [Asteroids](https://github.com/miguelith/asteroids) - An arcade game built with Python and Pygame as part of Boot.dev.
 - [AI Agent](https://github.com/miguelith/ai-agent) - A command-line AI agent built with Python, OpenRouter and the OpenAI SDK as part of Boot.dev.
 - [Static Site Generator](https://github.com/miguelith/static-site-generator) - A Markdown-to-HTML static site generator built with Python as part of Boot.dev.
+- [Hopn't](https://github.com/miguelith/hopnt) - An endless runner built with Python and Pygame for Boot.dev and The MFG Gambler's Game Jam.
 
 ### Elsewhere
 
